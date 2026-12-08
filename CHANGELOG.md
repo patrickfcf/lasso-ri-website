@@ -5,6 +5,9 @@ publicação nem uma versão já distribuída.
 
 ## Unreleased
 
+- Wrangler 4.171 e resoluções corrigidas de `ws` e `cross-spawn` para manter
+  a auditoria das ferramentas de desenvolvimento no CI.
+
 - typescript-eslint 8.73 e Wrangler 4.166, com TypeScript 7.1 beta fixado para
   satisfazer o peer do parser e manter a instalação reproduzível com `npm ci`.
 
