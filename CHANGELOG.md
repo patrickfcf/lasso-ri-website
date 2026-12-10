@@ -5,6 +5,9 @@ publicação nem uma versão já distribuída.
 
 ## Unreleased
 
+- O favicon usa os ícones originais claro e escuro do Lasso RI, com cantos
+  arredondados e transparentes. A variante acompanha a aparência do navegador.
+
 - Wrangler 4.171 e resoluções corrigidas de `ws` e `cross-spawn` para manter
   a auditoria das ferramentas de desenvolvimento no CI.
 
